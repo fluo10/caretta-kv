@@ -8,4 +8,11 @@ repository = "https://github.com/fluo10/caretta-kv"
 homepage = "https://github.com/fluo10/caretta-kv"
 keywords = ["sqlite", "key-value", "kv", "database", "storage"]
 
+[features]
+default = ["bundled"]
+bundled = ["rusqlite/bundled"]
+chrono = ["rusqlite/chrono"]
+uuid = ["rusqlite/uuid"]
+
 [dependencies]
+rusqlite = "0.37.0"
