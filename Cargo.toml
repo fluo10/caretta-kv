@@ -1,0 +1,11 @@
+[package]
+name = "caretta-kv"
+description = "An embedded key-value store based on SQLite"
+version = "0.0.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/fluo10/caretta-kv"
+homepage = "https://github.com/fluo10/caretta-kv"
+keywords = ["sqlite", "key-value", "kv", "database", "storage"]
+
+[dependencies]
